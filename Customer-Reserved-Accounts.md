@@ -1,6 +1,8 @@
 # Implement Customer Reserved Accounts 
-## How it works
+## Overview
 With the Monpy Customer Reserved Accounts, a merchant is able to generate a virtual account number with Sterling bank account number as the default. The generated account is specific and unique to each customer. Every transaction with the virtual account is immediately associated with the customer. 
+
+## Steps 
 
 Step 1: Set up authentication 
 
