@@ -1,3 +1,3 @@
-# Title of my document 
-## Sub-title
-Here is my documentation.
+# Implement Customer Reserved Accounts 
+## How it works
+With the Monnify Customer Reserved Accounts, a merchant is able to generate a virtual account number with Sterling bank account number as the default. The generated account is specific and unique to each customer. Every transaction with the virtual account is immediately associated with the customer. 
